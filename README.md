@@ -144,6 +144,7 @@ _Source: [Official WireGuard project website](https://www.wireguard.com/)_
 ![GitHub last commit](https://img.shields.io/github/last-commit/sandialabs/wiretap?style=flat-square&color=informational) :green_circle:
 - [coder/wush](https://github.com/coder/wush) - Simplest and fastest way to transfer files between computers via WireGuard.
 ![GitHub last commit](https://img.shields.io/github/last-commit/coder/wush?style=flat-square&color=informational) :green_circle:
+- [NoctHost WireGuard Config Generator](https://nocthost.com/tools/wireguard-config-generator) - Free client-side browser tool that generates WireGuard server and peer configurations with QR codes and firewall rules.
 
 ### Mesh Network
 
